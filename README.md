@@ -1,3 +1,4 @@
+![captura](practica.PNG)
 # Secuencia completa de instalación
 git clone [URL_DEL_REPOSITORIO]
 cd buscador-libros
